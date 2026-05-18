@@ -5,6 +5,7 @@ This repository publishes the public privacy policy and lightweight remote revie
 Public URLs after GitHub Pages is enabled:
 
 - `https://moonwing2020.github.io/NoteFlash-legal/privacy-policy.html`
+- `https://moonwing2020.github.io/NoteFlash-legal/data-deletion.html`
 - `https://moonwing2020.github.io/NoteFlash-legal/noteflash-config.json`
 
 ## GitHub Pages Setup
